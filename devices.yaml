@@ -1,0 +1,19 @@
+devices:
+  - name: Saman-WSL
+    device_type: linux
+    host: 172.21.34.117
+    port: 2222
+    username: anam
+    commands:
+      - hostname
+      - ip -brief addr
+      - ip route
+      - uname -a
+
+  - name: Fake-Router
+    device_type: cisco_ios
+    host: 10.99.99.1
+    port: 22
+    username: admin
+    commands:
+      - show running-config
